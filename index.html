@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Stash — Privacy Policy / 개인정보처리방침</title>
+<style>
+  :root { --bg:#0F1626; --card:#1B2438; --accent:#3DDC97; --fg:#E6ECF5; --muted:#9FB0C7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; line-height:1.65; }
+  .wrap { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:28px 0 8px; color:var(--accent); }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:24px; }
+  .card { background:var(--card); border-radius:14px; padding:20px 22px; margin-top:16px; }
+  a { color:var(--accent); }
+  .lang { display:flex; gap:8px; margin-bottom:20px; }
+  .lang button { background:var(--card); color:var(--fg); border:1px solid #2b374f; border-radius:999px; padding:6px 16px; font-size:14px; cursor:pointer; }
+  .lang button.active { background:var(--accent); color:#06140d; font-weight:700; border-color:var(--accent); }
+  ul { padding-left:18px; }
+  li { margin:4px 0; }
+  section { display:none; }
+  section.active { display:block; }
+  .foot { color:var(--muted); font-size:13px; margin-top:28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="lang">
+    <button id="btn-ko" class="active" onclick="setLang('ko')">한국어</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ================= 한국어 ================= -->
+  <section id="ko" class="active">
+    <h1>Simple Stash 개인정보처리방침</h1>
+    <div class="sub">최종 업데이트: 2026-07-05</div>
+
+    <div class="card">
+      <p><strong>Simple Stash는 신분증·여권·신용카드 등 민감한 자료를 기기 안에서만 암호화해 보관하는 완전 로컬 앱입니다.</strong> 개발자는 사용자의 어떤 데이터도 수집·전송·열람하지 않습니다.</p>
+    </div>
+
+    <h2>1. 수집하는 정보</h2>
+    <p><strong>없습니다.</strong> Simple Stash는 계정이 없고, 회원가입·로그인·분석(analytics)·광고 식별자를 사용하지 않습니다. 사용자가 저장한 이미지와 설정은 모두 기기 내부 저장소에만 존재합니다.</p>
+
+    <h2>2. 데이터 저장 및 보안</h2>
+    <ul>
+      <li>저장한 이미지는 Android Keystore 기반 <strong>AES‑256‑GCM</strong>으로 암호화되어 앱 내부 저장소에 보관됩니다.</li>
+      <li>잠금은 <strong>4자리 PIN(PBKDF2 해시)</strong>과 선택적 <strong>생체인증(지문)</strong>으로 보호됩니다.</li>
+      <li>백그라운드 전환 시 자동 잠금되며, 화면 캡처/최근 앱 미리보기 차단(FLAG_SECURE)을 지원합니다.</li>
+      <li>암호화 키는 기기 밖으로 내보내지지 않습니다.</li>
+    </ul>
+
+    <h2>3. 네트워크 사용</h2>
+    <p>Simple Stash는 <strong>인터넷 권한이 없습니다.</strong> 어떤 서버로도 데이터를 전송하지 않으며, 완전 오프라인으로 동작합니다. 이 설계로 <strong>의도치 않은 클라우드 업로드/백업을 원천 차단</strong>합니다.</p>
+
+    <h2>4. 권한</h2>
+    <ul>
+      <li><strong>카메라</strong>: 금고에 넣을 자료를 앱 내부에서 직접 촬영하기 위해 사용합니다. 촬영본은 갤러리/미디어 저장소를 거치지 않아 클라우드 사진 백업에 노출되지 않습니다.</li>
+      <li><strong>생체인증(USE_BIOMETRIC)</strong>: 잠금 해제에만 사용합니다.</li>
+    </ul>
+
+    <h2>5. 공유 및 내보내기</h2>
+    <p>공유·다운로드는 <strong>전적으로 사용자가 직접 실행</strong>할 때만 이루어집니다. 필요 시 <strong>가리기(마스킹)</strong>로 민감 부분을 덮은 편집본을 만들어 공유할 수 있고, 편집본은 원본과 별도 <strong>버전</strong>으로 관리됩니다. 암호화되지 않은 파일로 내보내기(다운로드)할 때는 보안이 해제된다는 경고를 표시합니다.</p>
+
+    <h2>6. 백업</h2>
+    <p>사용자가 직접 만드는 암호화 백업 파일(.ssvault)은 별도 비밀번호로 암호화됩니다. 이 파일의 저장 위치와 관리는 전적으로 사용자 책임이며, 개발자는 접근할 수 없습니다.</p>
+
+    <h2>7. 아동</h2>
+    <p>본 앱은 특정 연령을 대상으로 하지 않으며 아동으로부터 어떠한 정보도 수집하지 않습니다.</p>
+
+    <h2>8. 데이터 삭제</h2>
+    <p>앱을 삭제하면 암호화된 데이터와 키가 기기에서 모두 제거됩니다. 별도의 삭제 요청 절차가 필요 없습니다(서버에 데이터가 없기 때문입니다).</p>
+
+    <h2>9. 문의</h2>
+    <p>문의: <a href="mailto:cjhee90@gmail.com">cjhee90@gmail.com</a></p>
+
+    <div class="foot">본 방침은 앱 기능 변경에 따라 갱신될 수 있으며, 변경 시 이 페이지에 게시합니다.</div>
+  </section>
+
+  <!-- ================= English ================= -->
+  <section id="en">
+    <h1>Simple Stash Privacy Policy</h1>
+    <div class="sub">Last updated: 2026-07-05</div>
+
+    <div class="card">
+      <p><strong>Simple Stash is a fully on‑device app that encrypts and stores sensitive documents — IDs, passports, credit cards — locally.</strong> The developer does not collect, transmit, or access any of your data.</p>
+    </div>
+
+    <h2>1. Information we collect</h2>
+    <p><strong>None.</strong> Simple Stash has no accounts, no sign‑up/login, no analytics, and no advertising identifiers. The images you store and your settings live only in the app's private storage on your device.</p>
+
+    <h2>2. Storage &amp; security</h2>
+    <ul>
+      <li>Stored images are encrypted with <strong>AES‑256‑GCM</strong> using the Android Keystore, in the app's private storage.</li>
+      <li>Access is protected by a <strong>4‑digit PIN (PBKDF2‑hashed)</strong> and optional <strong>biometric (fingerprint)</strong> unlock.</li>
+      <li>The vault auto‑locks when backgrounded, and screenshot / recents‑preview blocking (FLAG_SECURE) is supported.</li>
+      <li>Encryption keys never leave the device.</li>
+    </ul>
+
+    <h2>3. Network</h2>
+    <p>Simple Stash <strong>has no Internet permission.</strong> It never sends data to any server and works entirely offline. This design <strong>prevents unintended cloud upload/backup</strong> by construction.</p>
+
+    <h2>4. Permissions</h2>
+    <ul>
+      <li><strong>Camera</strong>: to capture documents directly inside the app. Captures bypass the gallery/MediaStore, so they are not exposed to cloud photo backups.</li>
+      <li><strong>Biometric (USE_BIOMETRIC)</strong>: used only to unlock the app.</li>
+    </ul>
+
+    <h2>5. Sharing &amp; export</h2>
+    <p>Sharing and downloading happen <strong>only when you explicitly trigger them</strong>. You can create a <strong>masked</strong> edit that covers sensitive parts before sharing, and edits are kept as separate <strong>versions</strong> of the original. When you export an unencrypted file, a warning is shown that protection is being removed.</p>
+
+    <h2>6. Backup</h2>
+    <p>The encrypted backup file (.ssvault) you create is protected by its own password. Where it is stored and how it is managed is entirely up to you; the developer cannot access it.</p>
+
+    <h2>7. Children</h2>
+    <p>This app is not directed to any particular age group and does not knowingly collect information from children.</p>
+
+    <h2>8. Data deletion</h2>
+    <p>Uninstalling the app removes all encrypted data and keys from the device. No separate deletion request is needed, because no data exists on any server.</p>
+
+    <h2>9. Contact</h2>
+    <p>Contact: <a href="mailto:cjhee90@gmail.com">cjhee90@gmail.com</a></p>
+
+    <div class="foot">This policy may be updated as the app changes; updates will be posted on this page.</div>
+  </section>
+</div>
+
+<script>
+  function setLang(l){
+    document.getElementById('ko').classList.toggle('active', l==='ko');
+    document.getElementById('en').classList.toggle('active', l==='en');
+    document.getElementById('btn-ko').classList.toggle('active', l==='ko');
+    document.getElementById('btn-en').classList.toggle('active', l==='en');
+    document.documentElement.lang = l;
+  }
+</script>
+</body>
+</html>
